@@ -10,8 +10,8 @@ WebCommon serves as a **base template repository** that other projects can refer
 
 ```
 webcommon/
-├── docs/
-│   ├── index.html          # Base HTML template
+├── index.html              # Base HTML template
+├── css/
 │   └── style.css           # Base stylesheet
 ├── js/
 │   └── scripts.js          # Common JavaScript utilities
@@ -26,14 +26,14 @@ You can reference files from this repository using raw GitHub URLs in your other
 
 #### HTML Template
 ```html
-<link rel="stylesheet" href="https://raw.githubusercontent.com/dmitst/webcommon/main/docs/style.css">
+<link rel="stylesheet" href="https://raw.githubusercontent.com/dmitst/webcommon/main/css/style.css">
 <script src="https://raw.githubusercontent.com/dmitst/webcommon/main/js/scripts.js"></script>
 ```
 
 #### Direct File URLs
 
-- **HTML**: `https://raw.githubusercontent.com/dmitst/webcommon/main/docs/index.html`
-- **CSS**: `https://raw.githubusercontent.com/dmitst/webcommon/main/docs/style.css`
+- **HTML**: `https://raw.githubusercontent.com/dmitst/webcommon/main/index.html`
+- **CSS**: `https://raw.githubusercontent.com/dmitst/webcommon/main/css/style.css`
 - **JavaScript**: `https://raw.githubusercontent.com/dmitst/webcommon/main/js/scripts.js`
 
 ### Using as a Template
@@ -53,11 +53,11 @@ You can reference files from this repository using raw GitHub URLs in your other
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Game Project</title>
     <!-- Reference WebCommon styles -->
-    <link rel="stylesheet" href="https://raw.githubusercontent.com/dmitst/webcommon/main/docs/style.css">
+    <link rel="stylesheet" href="https://raw.githubusercontent.com/dmitst/webcommon/main/css/style.css">
 </head>
 <body>
     <h1>Welcome to My Game</h1>
-    
+
     <!-- Reference WebCommon scripts -->
     <script src="https://raw.githubusercontent.com/dmitst/webcommon/main/js/scripts.js"></script>
 </body>
