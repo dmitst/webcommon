@@ -1,0 +1,1297 @@
+# from Telc "Auf Jeden Fall" and "Einfach Gut" level A2.1 and A2.2
+abbiegen:сворачивать
+abgeben:отдавать
+abheben:взлетать
+ablegen:сдавать
+ablehnen:отклонять
+ablesen:считывать
+abmelden:снимать с учета
+absagen:отменять
+abschalten:выключать
+abschließen:оканчивать
+absetzen:снимать
+abstellen:отставить
+afrikanisch:африканский
+aggressiv:агрессивный
+aktuell:актуальный
+alternativ:альтернативный
+anbieten:предлагать
+anders:по-другому
+anerkannt:признанный
+anfordern:затребовать
+angeben:указывать
+anhaben:носить одежду
+anklicken:щелкнуть мышью (на ч-л)
+ankreuzen:поставить крестик
+anschauen:посмотреть
+anschließend:впоследствии
+anstrengend:напряжённый 
+arbeitslos:безработный
+asiatisch:азиатский
+aufheben:прекращать
+aufhören:прекратить
+aufpassen:следить
+aufregend:захватывающий
+aufrufen:вызывать
+aufschließen:отпирать
+ausblenden:скрыть
+ausdrucken:распечатать
+ausfallen:отменяться
+ausführen:выполнять
+ausgeben:выдавать
+ausgezeichnet:превосходный
+auspacken:распаковывать
+ausprobieren:пробовать
+ausreichend:достаточно
+ausschalten:выключать
+aussprechen:произносить
+aussuchen:выбрать
+ausziehen:съезжать(из квартиры),снимать (ожежду)
+außer:кроме
+außergewöhnlich:необычный
+außerhalb:снаружи
+bargeldlos:безналичный
+basteln:мастерить
+beachten:обращать внимание
+beantragen:подавать заявление
+bearbeiten:обрабатывать
+bedanken:благодарить
+bedeuten:означать
+bedienen:обслуживать
+beeilen:торопиться
+beenden:завершать
+befriedigend:удовлетворительно
+begleichen:оплатить
+begründen:обосновывать
+belasten:нагружать, переносить нагрузку
+belegen:подтверждать
+benötigen:нуждаться
+beraten:консультировать,советовать
+berechnen:рассчитать
+bereit:готов
+bereitstellen:предоставлять
+berufstätig:работающий
+beruhigen:успокаивать
+berühmt:знаменитый
+besetzt:занятый
+besonders:особенно
+besprechen:обсуждать
+bestellen:заказывать
+bestätigen:подтверждать
+betreffen:касаться (кого-либо)
+betätigen:приводить в действие
+bewahren:сохранять
+bewegen:двигать,bewegen:передвигать
+bewerben(sich):устраиваться на работу
+bitten (um):просить (о)
+blond:белокурый
+braten:жарить
+brennen:гореть
+bummeln:гулять
+chatten:общаться в чате
+dabei:при этом
+dagegen:против
+daheim:дома
+damals:в те времена
+damit:для того чтобы
+dankbar:благодарный
+darin:в этом
+das Abenteuer/Abenteuer:приключение
+das Abitur(Abi):аттестат зрелости
+das Abonnement (Abo)/ Abonnements (Abos):абонемент
+das Altglas:стеклянная тара
+das Amt/Ämter:офис
+das Amtsdeutsch:канцелярский немецкий язык
+das Arbeitslosengeld:пособие по безработице
+das Ausland:заграница
+das Ausländeramt:ведомство по делам иностранцев
+das Autofahren:ехать на машине
+das Baby/Babys:младенец
+das Bahnfahren:ехать на поезде
+das Bargeld:наличные деньги
+das Basketball:баскетбол
+das Benzin:бензин
+das Beratungsgespräch:консультативная беседа
+das Berufsfeld/Berufsfelder:профессиональное поле
+das Berufsinformationszentrum:центр информации по выбору профессии
+das Berufskolleg:профессиональный колледж
+das Besteck:столовые приборы
+das Bewerbungsgespräch/Bewerbungsgespräche:собеседование
+das Brett:доска
+das Bundesland:федеральная земля
+das Büfett/Büfetts:шведский стол
+das Camping:отдых в палатке
+das Catering:кейтеринг
+das Chaos:хаос
+das Date/Dates:свидание
+das Dessert/Desserts:десерт
+das Diplom:диплом
+das Dokument/Dokumente:документ
+das Ehepaar:супружеская пара
+das Einkaufszentrum/Einkaufszentren:торговый центр
+das Einwohnermeldeamt:отдел регистрации по месту жительства
+das Ende:конец
+das Enkelkind/Enkelkinder:внук/внучка
+das Erlebnis/Erlebnisse:опыт
+das Europa:Европа
+das Event:событие
+das Fach/Fächer:область, предмет
+das Familienbuch:семейная книжка
+das Familienmitglied/Familienmitglieder:член семьи
+das Feld/Felder:поле
+das Festival/Festivals:фестиваль
+das Festnetz:стационарный или домашний телефон
+das Festnetztelefon/Festnetztelefone:стационарный телефон
+das Feuer/Feuer:огонь
+das Feuerzeug:зажигалка
+das Finanzamt:налогово-финансовое ведомство
+das Forum:форум
+das Freizeitangebot/Freizeitangebote:предложение по организации досуга
+das Freizeitvergnügen:удовольствие от свободного времени
+das Gas:газ
+das Geburtsdatum/Geburtsdaten:дата рождения
+das Geburtsland:страна рождения
+das Gedicht/Gedichte:стихотворение
+das Gefühl/Gefühle:чувство
+das Gehalt/Gehälter:заработная плата
+das Geldstück/Geldstücke:монета
+das Gepäck:багаж
+das Gericht/Gerichte:блюдо
+das Geschirr:посуда
+das Geschlecht/Geschlechter:пол
+das Gewitter/Gewitter:гроза
+das Gift/Gifte:яд
+das Gipsbein:нога в гипсе
+das Girokonto:дебетовый счет
+das Glück:счастье
+das Gold:золото
+das Gras/Gräser:трава (чаще всего ед. ч.)
+das Gymnasium/Gymnasien:гимназия
+das Halbjahr:полугодие
+das Handgelenk:кисть руки
+das Handtuch/Handtücher:полотенце
+das Hauptgericht/Hauptgerichte:основное блюдо
+das Hausmittel/Hausmittel:домашнее средство
+das Herz/Herzen:сердце
+das Holz:дерево
+das Homeoffice:домашний офис
+das Hufeisen:подкова
+das Hähnchen/Hähnchen:курица
+das Immunsystem:иммунная система
+das Inserat/Inserate:объявление
+das Kabel/Kabel:кабель
+das Kennwort/Kennwörter:пароль
+das Kindergeld:детское пособие
+das Klavier/Klaviere:фортепьяно
+das Kleeblatt:лист клевера
+das Kleingeld:мелочь
+das Kompliment/Komplimente:комплимент
+das Konto/Konten:счет
+das Kostüm/Kostüme:костюм
+das Kreditinstitut/Kreditinstitute:кредитный институт
+das Kulturcafé:кафе с эстрадным представлением
+das Kurzprogramm:короткая программа
+das Küchengerät/Küchengeräte:кухонный прибор
+das Lehrmaterial:учебный материал
+das Lieblingsfach/Lieblingsfächer:любимый предмет
+das Marketing:маркетинг
+das Material:материал
+das Meeting/Meetings:совещание
+das Messer/Messer:нож
+das Mineralwasser:минеральная вода
+das Mitglied/Mitglieder:участник
+das Mobiltelefon/Mobiltelefone:мобильный телефон
+das Modegeschäft:магазин модной одежды
+das Muster:образец
+das Navigationsgerät(Navi):навигационный прибор
+das Onlinebanking:онлайн-банкинг
+das Parfüm/Parfüms:парфюм
+das Passwort/Passwörter:пароль
+das Pech:неудача
+das Personalbüro:помещение отдела кадров
+das Picknick/Picknicks:пикник
+das Pilates:пилатес
+das Produkt/Produkte:продукт
+das Programm/Programme:программа
+das Prost:Ваше здоровье!
+das Protokoll:протокол
+das Prüfungstraining:подготовка к экзамену
+das Quiz/Quiz:викторина
+das Röntgenbild/Röntgenbilder:рентгеновский снимок
+das Schach:шахматы
+das Schaubild:графическое изображение
+das Schaufenster:витрина
+das Schild/Schilder:табличка
+das Schmerzmittel/Schmerzmittel:обезболивающее средство
+das Schnitzel:шницель
+das Schnäppchen:выгодная покупка
+das Schulsystem:школьная система
+das Sekretariat:секретариат
+das Seminar/Seminare:семинар
+das Silber:серебряный
+das Smartphone/Smartphones:смартфон
+das Sparbuch/Sparbücher:сберегательная книжка
+das Sparkonto/Sparkonten:накопительный счет
+das Sparschwein/Sparschweine:копилка
+das Spielfeld:игровое поле
+das Spielzeug:игрушка
+das Sportergebnis/Sportergebnisse:спортивный результат
+das Steak:стейк
+das Stellenangebot:предложение работы
+das Stockwerk/Stockwerke:этаж
+das Straßenfest:уличный праздник
+das Studierendenwohnheim/Studierendenwohnheime:студенческое общежитие
+das Tattoo/Tattoos:татуировка
+das Teelicht/Teelichter:чайная свеча
+das Theater:театр
+das Thema/Themen:тема
+das Tier/Tiere:животное
+das Training/Trainings:тренинг
+das Treppenhaus/Treppenhäuser:лестничная клетка
+das Unglück:несчастье
+das Vanilleeis:ванильное мороженое
+das Verhalten:поведение
+das Verkehrszeichen/Verkehrszeichen:дорожный знак
+das Video/Videos:видео
+das Vitamin/Vitamine:витамин
+das Volleyball:волейбол
+das Volleyballspiel:волейбольная игра
+das Vorstellungsgespräch:собеседование
+das Würstchen:сосиска
+das Yoga:йога
+das Zeitmanagement:организация времени
+das Zelt/Zelte:палатка
+das Zertifikat:сертификат
+das Zeugnis/Zeugnisse:свидетельство,аттестат
+das Ziel/Ziele:цель
+das Übergewicht:избыточный вес
+das Überweisungsformular:бланк денежного перевода
+dass:что
+defekt:сломанный
+definitiv:определительный
+der Rettungsdienst/die Polizei rufen:вызывать службу спасения / полицию
+der Abschluss/Abschlüsse:окончание
+der Alkohol:алкоголь
+der Anbieter/Anbieter:поставщик
+der Anfänger:новичок
+der Angehörige/Angehörigen:родственник
+der Angestellte/Angestellten:сотрудник(die: -ца)
+der Anrufer:звонящий
+der Anschluss/Anschlüsse:пересадка (на другой поезд), подключение,стыковка
+der Anschlusszug/Anschlusszüge:поезд для пересадки
+der Ansprechpartner:контактное лицо
+der Antrag/Anträge:заявка
+der Antragsteller:заявитель
+der Appetit:аппетит
+der Arbeitgeber/Arbeitgeber:работодатель
+der Arbeitsauftrag/Arbeitsaufträge:рабочее задание
+der Arbeitsbeginn:начало работы
+der Arbeitsschutz:охрана труда
+der Arbeitsvertrag/Arbeitsverträge:трудовой договор
+der Aufenthalt:пребывание
+der Ausbildungsplatz:место обучения
+der Ausgleich:компенсация
+der Aushilfsjob:временная работа
+der Ausschlag/Ausschläge:сыпь
+der Ausweis/Ausweise:удостоверение личности
+der Auszubildende (Azubi)/Auszubildende:ученик(-ца)
+der Automat:автомат
+der Autounfall/Autounfälle:автомобильная авария
+der Außendienst:выездная работа
+der BIC:банковский идентификационный код
+der Babyartikel/Babyartikel:товары для малышей
+der Babysitter:приходящий нянь
+der Bachelor:бакалавр
+der Bankkaufmann/Bankkaufmänner:сотрудник банка
+der Bankschalter:касса в банке
+der Bart/Bärte:борода
+der Beauftragte:уполномоченный
+der Beinbruch:перелом ноги
+der Bekannte/Bekannten:знакомый(die: -ая)
+der Benutzername:имя пользователя
+der Beratungstermin/Beratungstermine:консультация
+der Bereich:сфера
+der Bericht/Berichte:доклад
+der Berufswunsch:профессиональное устремление
+der Betrag/Beträge:сумма
+der Bewerber:соискатель на должность
+der Bezirk:район
+der Bildschirm/Bildschirme:экран,монитор
+der Bildungsweg:образовательный путь
+der Biomüll:органические отходы
+der Blick:взгляд
+der Boden/Böden:пол
+der Brand:пожар
+der Brandfall:пожар
+der Brandmelder:датчик обнаружения возгорания
+der Brandschutz:противопожарная защита
+der Briefkasten/Briefkästen:почтовый ящик
+der Bäckereifachverkäufer:специалист по продажам хлебобулочных изделий
+der Bürger/Bürger:гражданин
+der Champignon/Champignons:шампиньон
+der Chor:хор
+der Daumen:большой палец
+der Dieb:вор
+der Duft:аромат
+der Ehepartner:супруг
+der Einlass:пропуск
+der Eintritt:вход
+der Einwohner/Einwohner:житель
+der Einzug:въезд
+der Eiswürfel/Eiswürfel:кубик льда
+der Elternabend:родительское собрание
+der Elternsprechtag:день консультаций с родителями
+der Englischlehrer:учитель английского языка
+der Entwurf/Entwürfe:проект
+der Erfolg/Erfolge:успех
+der Fahrkartenschalter:касса по продаже билетов
+der Fahrradhelm:велосипедный шлем
+der Fahrradständer:стойка для велосипедов
+der Fernbus:автобус дальнего следования
+der Feuerlöscher:огнетушитель
+der Flohmarkt/Flohmärkte:блошиный рынок
+der Flug/Flüge:рейс
+der Fotograf:фотограф
+der Frauenarzt/Frauenärzte:гинеколог
+der Friseur/Friseure:парикмахер
+der Frisör:парикмахер
+der Geburtsname:фамилия при рождении
+der Geburtsort:место рождения
+der Gegensatz:противоположность
+der Geiger:скрипач
+der Geldautomat/Geldautomaten:банкомат
+der Geldschein (schein)/Geldscheine:банкнота
+der Glascontainer:бак для сбора стеклотары
+der Grafiker:художник-график
+der Grill:гриль
+der Grillplatz/Grillplätze:место для гриля
+der Grund/Gründe:основание,причина
+der Gürtel:пояс
+der Halt:остановка
+der Handwerker/Handwerker:мастер
+der Hausbewohner:жилец дома
+der Hausmeister:управдом
+der Helm/Helme:шлем
+der Hof:двор
+der Humor:юмор
+der Informatiker:программист
+der Integrationskurs:интеграционный курс
+der Integrationsverein:общество по интеграции
+der Internetanschluss/Internetanschlüsse:доступ в интернет
+der Internetzugang:доступ в интернет
+der Interviewpartner:интервьюируемый
+der Job/Jobs:работа
+der Journalist/Journalisten:журналист
+der Jugendliche/Jugendlichen:подросток,юноша
+der Kabelsalat:сплетение проводов
+der Kamm/Kämme:расческа
+der Karneval:карнавал
+der Kellerzugang:доступ в подвал
+der Kinderarzt/Kinderärzte:педиатр
+der Kinderwagen/Kinderwagen:детская коляска
+der Klassenlehrer:классный руководитель
+der Knochen/Knochen:кость
+der Knöchel:лодыжка
+der Kommentar/Kommentare:комментарий
+der Konflikt/Konflikte:конфликт
+der Kontoauszug/Kontoauszüge:выписка по счету
+der Kontoinhaber:владелец счета
+der Kontostand:состояние счета
+der Kopfhörer:наушники
+der Korb:корзина
+der Krimi/Krimis:детектив
+der Kumpel:приятель
+der Lebenslauf/Lebensläufe:биография,резюме
+der Lebenspartner:спутник жизни
+der Lebensweg/Lebenswege:жизненный путь
+der Leiter/Leiter:руководитель
+der Leser:чтец
+der Lichtbildausweis:удостоверение личности с фотографией
+der Lieferant:поставщик
+der Lärm:шум
+der Löffel/Löffel:ложка
+der Magen:желудок
+der Makler:маклер
+der Manager/Manager:менеджер
+der Mietvertrag/Mietverträge:догово́р о на́йме
+der Mitbewohner/Mitbewohner:сосед по комнате или квартире,сожитель
+der Modedesigner:дизайнер моды
+der Modeschmuck:бижутерия
+der Motor/Motoren:мотор
+der Musiker/Musiker:музыкант
+der Muskel/Muskeln:мускул
+der Nachteil/Nachteile:недостаток
+der Nachtisch:десерт
+der Nagel/Nägel:ноготь
+der Neffe:племянник
+der Newsletter:новостная рассылка
+der Notfall/Notfälle:неотложный случай
+der Notruf/Notrufe:экстренный вызов
+der Nulltarif:нулевой тариф
+der Ofen:духовка
+der Ohrring/Ohrringe:сережка
+der PC/PCs:компьютер,ПК
+der PIN:персональный идентификационный номер
+der Pass/Pässe: паспорт
+der Personalausweis/Personalausweise:удостоверение личности
+der Personalleiter:начальник отдела кадров
+der Pfennig/Pfennige:пфенниг
+der Physiotherapeut/Physiotherapeuten:физиотерапевт
+der Pilot:пилот
+der Polizist:полицейский
+der Pool/Pools:бассейн
+der Punkt/Punkte:пункт
+der Quatsch:чепуха
+der Rat:совет
+der Ratschlag/Ratschläge:совет
+der Realschulabschluss:аттестат об окончании реального училища
+der Rechnungsbetrag:сумма по счету-фактуре
+der Regenschirm:зонт
+der Reichtum:богатство
+der Reifen/Reifen:шина
+der Reiseführer/Reiseführer:путеводитель
+der Reisepass/Reisepässe:загранпаспорт
+der Respekt:уважение
+der Restaurantfachmann:официант
+der Restmüll:остаточные отходы
+der Rettungswagen/Rettungswagen:машина скорой помощи
+der Router/Router:роутер
+der Ruhetag/Ruhetage:выходной день
+der Rundgang/Rundgänge:экскурсия
+der Saal/Säle:зал
+der Schaffner:проводник
+der Schafskäse:овечий сыр
+der Schauspieler/Schauspieler:актер
+der Schein/Scheine:купюра
+der Schinken/Schinken:ветчина
+der Schmuck:украшение
+der Schnupperkurs:ознакомительный курс
+der Schnurrbart:усы
+der Schock/Schocks:шок
+der Schornsteinfeger:трубочист
+der Schrei:крик
+der Schulleiter:школьный директор
+der Selbstständige/Selbständigen:самозанятый(die: -ая)
+der Senior:пенсионер
+der Serviceschalter:окошко по обслуживанию
+der Sicherheitsgurt/Sicherheitsgurte:ремень безопасности
+der Sieg:победа
+der Snack/Snacks:закуска
+der Sozialpädagoge:социальный педагог
+der Spaziergang:прогулка
+der Spiegel:зеркало
+der Sportplatz/Sportplätze:спортивная площадка
+der Sportunterricht:физкультура
+der Sportverein:спортивное общество
+der Stadtpark/Stadtparks:городской парк
+der Stau/Staus:пробка
+der Stellplatz/Stellplätze:место для парковки
+der Stiefel/Stiefel:сапоги
+der Stoff:материал
+der Streit:ссора
+der Tango:танго
+der Tanzkurs:курс танцев
+der Teamleiter/Teamleiter:руководитель коллектива
+der Teenager/Teenager:подросток
+der Teil:часть
+der Test/Tests:тест
+der Tierpfleger:смотритель в зоопарке
+der Tippfehler:опечатка
+der Tischler:столяр
+der Toaster:тостер
+der Topf/Töpfe:кастрюля
+der Trainer:тренер
+der Trend/Trends:тенденция
+der Trick/Tricks:уловка
+der Tänzer:танцор
+der Täter:преступник
+der Umzugskarton/Umzugskartons:коробка для упаковки вещей во время переезда
+der Unterschied/Unterschiede:разница
+der Veganer/Veganer:веган
+der Vegetarier/Vegetarier:вегетарианец
+der Veranstaltungshinweis/Veranstaltungshinweise:информация о мероприятии
+der Veranstaltungstipp/Veranstaltungstipps:рекомендация на мероприятие
+der Verbraucherzähler:счетчик потребления
+der Verkehr:трафик
+der Versicherungsnehmer:застрахованное лицо
+der Versicherungstarif:страховой тариф
+der Versuch/Versuche:попытка
+der Vertrag/Verträge:контракт, договор
+der Vertrieb:сбыт
+der Verwendungszweck/Verwendungszwecke:назначение
+der Vokabeltest/Vokabeltests:тест словарного запаса
+der Vorschlag/Vorschläge:предложение
+der Vorteil/Vorteile:преимущество
+der Vortrag:доклад
+der Wagen/Wagen:автомобиль
+der Wald/Wälder:лес
+der Wanderschuh/Wanderschuhe:туристские ботинки
+der Wecker:будильник
+der Werbeflyer:рекламная листовка
+der Werbetexter:составитель рекламных текстов
+der Wettbewerb/Wettbewerbe:соревнование
+der Wunsch/Wünsche:желание
+der Zahlungsempfänger:получатель/получательница платежа
+der Zeitungsartikel/Zeitungsartikel:газетная статья
+der Zeuge:свидетель
+der Zoo/Zoos:зоопарк
+der Zugang/Zugänge:доступ
+der Zähler:счетчик
+der Österreicher/Österreicher:австриец
+der Überfall/Überfälle:нападение
+deshalb:поэтому
+deutlich:явно
+dich:тебя
+dick:толстый
+die Abendkasse:касса для продажи билетов перед началом вечерних спектаклей
+die Abgase:выхлопные газы
+die Ablesung:считывание
+die Abmeldung:снятие с учета
+die Absicht/Absichten:намерение
+die Abteilung/Abteilungen:отдел
+die Accessoires:аксессуары
+die Akupunktur:иглоукалывание
+die Allergie/Allergien:аллергия
+die Alternative:альтернатива
+die Anfrage/Anfragen:запрос
+die Angst/Ängste:страх
+die Anschrift:адрес
+die Anweisung/Anweisungen:указание
+die Apfelschorle:яблочный сок с минеральной водой
+die Arbeitsagentur:агентство по трудоустройству
+die Arbeitserlaubnis:разрешение на работу
+die Arbeitslosenversicherung:страхование на случай потери работы
+die Arbeitsvermittlung:посредничество в трудоустройстве
+die Arbeitszeit/Arbeitszeiten:рабочее время
+die Architektur:архитектура
+die Armut:бедность
+die Aubergine/Auberginen:баклажан
+die Aufenthaltserlaubnis:разрешение на [временное] пребывание,ВНЖ
+die Auflistung:перечисление
+die Ausgabe/Ausgaben:выдача
+die Ausländerbehörde:отдел виз и регистраций иностранных граждан
+die Ausrüstung:оснащение
+die Aussicht:перспектива
+die Aussprache:произношение
+die Ausstattung/Ausstattungen:оснащение
+die Autobahn/Autobahnen:автотрасса
+die Badesachen:одежда для купания
+die Band/Bands(das,der):der:том,das:лента,die:музыкальная группа
+die Bankkarte:банковская карта
+die Bankkauffrau/Bankkauffrauen:сотрудница банка
+die Bankleitzahl:код банка
+die Basis:основа
+die Baustelle/Baustellen:строительная площадка
+die Begrüßung/Begrüßungen:приветствие
+die Behandlung/Behandlungen:лечение
+die Behörde/Behörden:государственное учреждение
+die Bekleidung:одежда
+die Beratung:консультация
+die Berufsausbildung:профессиональное обучение
+die Berufsschule:школа профессионального обучения
+die Bescheinigung/Bescheinigungen:свидетельство
+die Beschwerde/Beschwerden:жалоба
+die Besprechung:совещание
+die Bestellnummer:номер заказа
+die Bestellung:заказ
+die Bestätigung/Bestätigungen:подтверждение
+die Bettwäsche:постельное белье
+die Bewerbung/Bewerbungen:заявление (о приеме на работу, о зачислении)
+die Biologie:биология
+die Biotonne:бак для органических отходов
+die Brandbekämpfung:борьба с пожаром
+die Bratwurst/Bratwürste:колбаса
+die Broschüre:брошюра
+die Buchhaltung:бухгалтерия
+die Bürgerin/Bürgerinnen:гражданка
+die Büroorganisation:офисная организация
+die Bürste/Bürsten:щётка
+die Chemie:химия
+die Creme/Cremes:крем
+die Currywurst:жареная сосиска с соусом карри
+die Dame/Damen:дама
+die Dankbarkeit:благодарность
+die Datei/Dateien:файл
+die Dauer:продолжительность
+die Decke:потолок
+die Ecke/Ecken:угол
+die Eheschließung/Eheschließungen:бракосочетание
+die Einbauküche:встроенная кухня
+die Einfahrt/Einfahrten:въезд
+die Eingabe/Eingaben:ввод данных
+die Einweihungsparty:новоселье
+die Einweisung:инструктаж
+die Einwohnerin/Einwohnerinnen:жительница
+die Einwurfzeit/Einwurfzeiten:время работы
+die Elektrik:электрика
+die Elektronik:электроника
+die Empfehlung/Empfehlungen:рекомендация
+die Energie:энергия
+die Entspannung:расслабление
+die Erdkunde:география
+die Erholung:отдых
+die Fachhochschule:высшая профессиональная школа
+die Fachhochschulreife:специализированное среднее образование
+die Fahrt/Fahrten:поездка
+die Familienkasse:ведомство по финансовой поддержке семей
+die Fernwärme:центральное отопление
+die Feuerwehr:пожарная часть
+die Filiale/Filialen:филиал
+die Fitness:фитнес
+die Flamme/Flammen:огонь
+die Flipflops:шлепанцы
+die Fortbildung/Fortbildungen:дальнейшее обучение
+die Frauenärztin/Frauenärztinnen:гинекологиня
+die Freizeitaktivität/Freizeitaktivitäten:активное проведение досуга
+die Fremdsprache/Fremdsprachen:иностранный язык
+die Freude:радость
+die Friseurin/Friseurinnen:парикмахерша
+die Fähre/Fähren:паром
+die Führung/Führungen:руководство
+die Gabel/Gabeln:вилка
+die Gastronomie:заведение общественного питания
+die Geburt/Geburten:рождение
+die Geburtsurkunde:свидетельство о рождении
+die Gebühr/Gebühren:сбор
+die Geldbörse:кошелек
+die Gemüselasagne:овощная лазанья
+die Gesamtschule:единая школа
+die Geschichte/Geschichten:история
+die Gewalt:насилие
+die Girocard:дебетовая карта
+die Glatze:лысина
+die Grafik/Grafiken:графика
+die Grillkohle:уголь для гриля
+die Grillsoße:соус для гриля
+die Grillzange:щипцы для гриля
+die Großstadt/Großstädte:большой город
+die Grundschule/Grundschulen:начальная школа
+die Gulaschsuppe:суп-гуляш
+die Gurtpflicht:обязательность использования ремней безопасности
+die Gymnastik:гимнастика
+die Gästeliste/Gästelisten:список гостей
+die Haarpflege:уход за волосами
+die Handwerkerin/Handwerkerinnen:мастер (женщина)
+die Hauptschule:основная школа
+die Hauptstadt/Hauptstädte:столица
+die Hausordnung:правила внутреннего распорядка
+die Hausregel/Hausregeln:правила проживания в доме
+die Hausreinigung:уборка дома
+die Hausverwaltung:управление дома
+die Hausärztin/Hausärztinnen:домашнияя врачиха
+die Haut:кожа
+die Hautpflege:уход за кожей
+die Heimat:родина
+die Hektik:суета
+die Hinfahrt/Hinfahrten:поездка туда
+die Hüfte/Hüften:бедро
+die IBAN:идентификационный банковский код IBAN
+die Innenstadt:городской центр
+die Integration:интеграция
+die Journalistin/Journalistinnen:журналистка
+die Jugendherberge/Jugendherbergen:молодежное общежитие
+die Karriere/Karrieren:карьера
+die Kategorie/Kategorien:категория
+die Kenntnisse:знания
+die Kerze/Kerzen:свеча
+die Kinderbetreuung/Kinderbetreuungen:забота о детях, детский сад
+die Kindertagesstätte (Kita)/Kindertagesstätten (Kitas):детский сад
+die Kinderärztin/Kinderärztinnen:педиатр (женщина)
+die Kindheit:детство
+die Kinokarte:билет в кино
+die Klassenarbeit:классная работа
+die Kleinmöbel:малогабаритная мебель
+die Klinik/Kliniken:клиника
+die Kneipe:пивная
+die Kommode:комод
+die Kommunikation:коммуникация
+die Komödie/Komödien:комедия
+die Kontonummer/Kontonummern:номер счета
+die Kontoverbindung:реквизиты счета
+die Kopie/Kopien:копия
+die Kosmetik:косметика
+die Kosmetiktasche:косметичка
+die Kostenerstattung:возмещение расходов
+die Kostenübernahme:принятие на себя расходов
+die Kraft/Kräfte:сила
+die Kreditkarte/Kreditkarten:кредитная карта
+die Krücke/Krücken:костыль
+die Kundenbetreuung:обслуживание клиентов
+die Kundennummer/Kundennummern:клиентский номер
+die Kundenreferenz:справочный номер клиента
+die Kunst:искусство
+die Kursgebühr:оплата за курс
+die Körperpflege:личная гигиена
+die Küchenhilfe:помощник на кухне
+die Landschaft/Landschaften:пейзаж
+die Laufbahn:карьера
+die Lehre:учеба
+die Leidenschaft:страсть
+die Leistung/Leistungen:услуга
+die Leiterin/Leiterinnen:руководительница
+die Lieblingsfarbe:любимый цвет
+die Lust:желание
+die Managerin/Managerinnen:менеджерша
+die Maschine/Maschinen:(кофе)машина
+die Massage:массаж
+die Mathearbeit:работа по математике
+die Maus:мышь
+die Meditation:медитация
+die Mehrfachsteckdose:многоместная розетка
+die Meinung/Meinungen:мнение
+die Menge:количество
+die Messe/Messen:ярмарка
+die Mitbewohnerin/Mitbewohnerinnen:соседка по комнате или квартире
+die Mitte:центр
+die Mitteilung:сообщение
+die Mittelschule:средняя школа
+die Mitternacht:полночь
+die Musikerin/Musikerinnen:музыкантша
+die Müllabfuhr:вывоз мусора
+die Münze/Münzen:монета
+die Nachbarschaft:микрорайон
+die Nachbereitung:анализ результатов урока
+die Nachricht/Nachrichten:сообщение
+die Nachtruhe:ночной отдых
+die Naturkosmetik:косметика на натуральной основе
+die Nichte/Nichten:племянница
+die Notaufnahme/Notaufnahmen:отделение скорой помощи
+die Note/Noten:банкнота, заметка, оценка
+die Notiz/Notizen:примечание
+die Nummer:номер
+die Nähe:близость
+die Oberschule:средняя школа
+die Oper/Opern:опера
+die Option:вариант
+die Orthopädin/Orthopädinnen:ортопедка
+die Panne/Pannen:поломка
+die Parfümerie:парфюмерный магазин
+die Party/Partys:вечеринка
+die Personalabteilung:отдел кадров
+die Pflegeversicherung:на случай потребности в постороннем уходе
+die Pflicht:обязанность
+die Physiotherapeutin/Physiotherapeutinnen:физиотерапевтка
+die Planung:планирование
+die Politik:политика
+die Präsentation/Präsentationen:презентация
+die Prüfung:экзамен
+die Qualität/Qualitäten:качество
+die Radtour/Radtouren:поездка на велосипеде
+die Realschule:реальная школа
+die Rechnung:счет
+die Rechnungsnummer:номер счета-фактуры
+die Rede:речь
+die Regie:постановка
+die Region/Regionen:регион
+die Reihenfolge:последовательность
+die Reinigungsarbeiten:работы по уборке
+die Reisemöglichkeit/Reisemöglichkeiten:возможный маршрут
+die Religion:религия
+die Rente/Renten:пенсия
+die Rentenversicherung:обязательное пенсионное страхование
+die Reservierung:бронь
+die Restaurantfachfrau:официантка
+die Rezeption/Rezeptionen:ресепшен
+die Rolle/Rollen:роль
+die Rückenmuskulatur:мускулатура спины
+die Rückfahrt/Rückfahrten:обратная поездка
+die Rückfrage:встречный вопрос
+die Schauspielerin/Schauspielerinnen:актриса
+die Scheidung/Scheidungen:развод
+die Schmerztablette:обезболивающая таблетка
+die Schuhgröße:размер обуви
+die Schulform:школьная форма
+die Schulpflicht:обязательное школьное обучение
+die Schulzeit:школьное время
+die Schwangerschaft/Schwangerschaften:беременность
+die Schwellung:опухание
+die Schönheit:красота
+die Schüssel:ключ
+die Sehenswürdigkeit/Sehenswürdigkeiten:достопримечательность
+die Shorts:шорты
+die Sicherheit:безопасность
+die Situation/Situationen:ситуация
+die Sozialversicherung:социальное страхование
+die Speisekarte/Speisekarten:меню
+die Spielwaren:игрушки
+die SportHalle(Halle)/Hallen:(спортивный) зал
+die Sportart:вид спорта
+die Staatsangehörigkeit:гражданство
+die Startseite:начальная страница
+die Steckdose:розетка
+die Stelle:должность
+die Stellenanzeige/Stellenanzeigen:объявление о вакансии
+die Stellensuche:поиск работы
+die Steuer:налог
+die Strafe/Strafen:штраф
+die Strecke/Strecken:расстояние
+die Struktur:структура
+die Störung/Störungen:помеха
+die Süßigkeit/Süßigkeiten:сладость
+die Süßigkeiten:сладости
+die TAN:номер трансакции
+die Tagesordnung:распорядок дня
+die Taste/Tasten:кнопка
+die Teamleiterin/Teamleiterinnen:руководительница коллектива
+die Technikerin/Technikerinnen:техник (женщина)
+die Teilnahme:участие
+die Teilnahmebescheinigung:свидетельство об участии
+die Teilzeitstelle:должность с неполной ставкой
+die Terminplanung:планирование встреч
+die Theorie:теория
+die Therapie:терапия
+die Tiefgarage:подземный гараж
+die Tischdecke:скатерть
+die Tischdekoration:украшение стола
+die Tonne:бак
+die Tour/Touren:тур
+die Trennung/Trennungen:расставание
+die Tüte:пакет
+die Umfrage:опрос
+die Umkleide:кабина для переодевания
+die Umschulung/Umschulungen:переподготовка
+die Unfallversicherung: страхование от несчастных случаев на производстве и профессиональных заболеваний
+die Uniform:униформа
+die Unterkunft/Unterkünfte:проживание
+die Unterlagen:документы
+die Urkunde/Urkunden:свидетельство
+die Variante/Varianten:вариант
+die Vase/Vasen:ваза
+die Veganerin/Veganerinnen:веганка
+die Vegetarierin/Vegetarierinnen:вегетарианка
+die Verabredung/Verabredungen:договоренность
+die Verabschiedung:прощание
+die Veranstaltung/Veranstaltungen:мероприятие
+die Verbindung/Verbindungen:связь
+die Vergangenheit:прошлое
+die Vermeidung:избегание
+die Verpackung/Verpackungen:упаковка
+die Versicherung/Versicherungen:страхование
+die Verspannung/Verspannungen:напряжение
+die Verspätung/Verspätungen:опоздание
+die Videokonferenz/Videokonferenzen:видеоконференция
+die Vollzeitstelle:должность с полной ставкой
+die Voraussetzung/Voraussetzungen:предварительное требование
+die Vorbereitung:подготовка
+die Vorkenntnisse:предварительные знания
+die Vorlage/Vorlagen:предъявление
+die Vorlesung/Vorlesungen:лекция
+die Vorschrift:предписание
+die Vorsicht:осторожность
+die Vorspeise/Vorspeisen:закуска
+die Vorstellung/Vorstellungen:представление
+die Wanderung/Wanderungen:прогулка
+die Webseite/Webseiten:веб-сайт
+die Weiterbildung/Weiterbildungen:повышение квалификации
+die Werbeagentur:рекламное агентство
+die Wettervorhersage:прогноз погоды
+die Wiese/Wiesen:луг
+die Wirtschaft:экономика
+die Wohnungsbesichtigung:просмотр квартиры
+die Wurst/Würste:колбаса
+die Wut:гнев
+die Wärmflasche:грелка
+die Wäsche:белье
+die Zeitschrift/Zeitschriften:журнал
+die Zimmerlautstärke:умеренная громкость
+die Zucchini:кабачки
+die Zufriedenheit:удовлетворенность
+die Zukunft:будущее
+die Zulassungsstelle:орган регистрации транспортных средств
+die persönlichen Daten:персональные данные
+die Österreicherin/Österreicherinnen:австрийка
+die Überraschung/Überraschungen:сюрприз,удивлёние
+die Überschrift/Überschriften:заголовок
+die Übersiedlung:переселение
+die Überstunde/Überstunden:сверхурочное время
+die Überwachungskamera/Überwachungskameras:камера наблюдения
+die Überweisung/Überweisungen:денежный перевод
+dieselbe:та же самая
+diskutieren:обсуждать
+drüben:там
+drücken:нажимать
+durchschnittlich:в среднем
+dünn:худой
+echt:настоящий
+egal:все равно
+eigen:собственный
+eigentlich:действительно
+eincremen:наносить крем(-ся)
+eindecken:покрывать
+einfarbig:однотонный
+eingeben:вводить данные
+einheimisch:местный
+einpacken:упаковывать
+einrichten:обставлять мебелью
+einschalten:включать
+einzahlen:вносить деньги
+einzeln:отдельно
+einziehen:въезжать
+empfehlen:рекомендовать
+empfindlich:чувствительный
+enden:заканчивать
+engagieren:связывать обязательством
+entdecken:обнаруживать
+entfernt:далеко, удаленный
+enthalten:содержать в себе
+entlang:вдоль
+entscheiden:решать
+entschuldigen:извинять
+entsorgen:утилизировать
+entwickeln:развивать
+erfahren:узнать
+erfolgen:происходить
+erfolgreich:успешный
+erforderlich:требуемый
+erhalten:получить
+erinnern:напоминать,вспоминать(sich)
+erlauben:разрешать
+erledigen:выполнять
+erreichen:добраться
+erstatten:возместить
+erwarten:ожидать
+erwischen:поймать
+eröffnen:открывать
+etwa:примерно
+europäisch:европейский
+fantastisch:фантастический
+fehlen:отсутствовать
+fest:твердый; das ... - праздник
+fit:в хорошей форме
+fleißig:прилежный
+fliehen:спасаться бегством
+flirten:флиртовать
+flüssig:жидкий
+folgen:следовать
+folgend:указанный ниже
+formell:формальный
+formulieren:формулировать
+fortgeschritten:продвинутый
+fremd:чужой
+frittieren:жарить во фритюре
+fröhlich:весёлый
+funktionieren:функционировать
+gassi:(+ gehen) выгуливать собаку
+gebraten:жареный
+gebraucht:подержанный
+gefährden:подвергать опасности
+gefährlich:опасный
+gegrillt:поджаренный на гриле
+gehören:принадлежать
+gemischt:смешанный
+genehmigen:разрешать
+genial:гениальный
+genug:достаточно
+gepunktet:в горошек
+gesamt:итого
+gesetzlich: обязательное (по закону)
+gesondert:раздельный
+gestalten:оформлять
+gestreift:полосатый
+gesundheitlich:в отношении здоровья
+gewinnen:выигрывать
+glatt:гладкий
+googeln:искать в интернете
+gratis:даром
+griechisch:греческий
+handwerklich:ремесленный
+herausfinden:обнаруживать
+heraussuchen:подыскивать
+herein:сюда
+herrlich:великолепный
+herstellen:изготавливать
+herum:вокруг
+herunterladen:скачивать с сервера
+herzlich:сердечно
+heutzutage:в наши дни
+hiermit:настоящим (документом)
+hierzu:к этому
+hin:туда
+hinfahren:поехать туда
+hinfallen:упасть
+hingehen:идти туда
+hoch:высокий,высоко
+hochladen:загрузить на сервер
+hochlegen:положить наверх
+hoffen:надеяться
+hoffentlich:надеюсь; надеяться, что
+holen:забирать,приносить
+höflich:вежливый
+hübsch:симпатичный
+indirekt:косвенный
+informieren:информировать
+intelligent:умный
+interessieren:интересоваться
+international:интернациональный,международный
+irgendwo:где-то
+jederzeit:в любое время
+jeweils:в каждом случае
+jobben:подрабатывать
+jucken:чесаться
+jährlich:ежегодно
+kaputtgehen:ломаться
+kaputtmachen:ломать
+kariert:клетчатый
+kaufmännisch:коммерческий
+kennenlernen:знакомиться
+kennzeichnen:помечать
+klagen:жаловаться
+knackig:соблазнительный
+kommunizieren:общаться
+kompakt:компактный
+kompliziert:сложный
+kontrollieren:контролировать,проверять
+konzentrieren:концентрироваться
+kopieren:копировать
+kostenfrei:бесплатно
+kostenlos:бесплатно
+krankschreiben:выдать больничный лист
+kämmen:расчесывать(-ся)
+kühl:прохладный
+kühlen:охлаждать
+kündigen:расторгать договор, увольнять(ся)
+kürzen:сокращать
+lachen:смеяться
+legen:класть
+leidtun:вызывать сочувствие,сожалеть
+leihen:одалживать
+liefern:поставлять
+lockig:кудрявый
+losfahren:выезжать,трогаться с места
+lächeln:улыбаться
+löschen:удалять
+lösen:решать
+lückenlos:без пробелов
+mailen:отправлять по электронной почте
+malen:рисовать, красить
+manche:некоторые
+mangelhaft:неудовлетворительно
+massieren:массировать
+meinen:полагать
+meist:чаще всего
+melden:сообщать
+mich:меня
+miserabel:ужасный
+mitfahren:ехать вместе с кем-то
+mithelfen:помогать
+mitmachen:принимать участие
+mitnehmen:брать с собой
+mitschreiben:записывать
+mittlere:средний
+mobil:мобильный
+monatlich:ежемесячно,месячный
+motiviert:мотивированный
+männlich:мужской
+möglich:возможный
+nachhaltig:устойчивый
+nachher:потом
+nachschauen:смотреть вслед
+nah:близко
+negativ:отрицательный
+nennen:называть
+nervig:раздражающий
+nervös:нервный
+normal:нормальный
+normalerweise:обычно
+notieren:записывать, делать заметки
+nutzen:использовать
+nähen:шить
+nämlich:именно
+nötig:нужный
+ob:ли
+olympisch:олимпийский
+operieren:оперировать
+ordnungsgerecht:в соответствии с порядком
+parken:парковаться
+passend:подходящий
+perfekt:идеальный
+persönlich:лично
+pflegen:заботиться (sich)
+planmäßig:по расписанию
+plötzlich:внезапно
+preiswert:недорогой
+prima:отлично!
+privat:частный
+produzieren:производить
+professionell:профессионально
+präsentieren:представлять
+rasieren:брить(-ся)
+reagieren:реагировать
+reduzieren:уменьшить
+reich:богатый
+reichlich:обильный
+reinigen:очищать
+reizen:раздражать
+renoviert:отремонтированный
+reservieren:бронировать
+rhythmisch:ритмический
+romantisch:романтичный
+sauber:чистый
+schaffen:справляться
+scharf:острый
+schick:шикарный
+schieben:перемещать
+schieflaufen:не удаваться
+schimpfen:ругаться
+schlachten:резать скот
+schlafengehen:идти спать
+schlank:худой
+schließlich:в конце концов,наконец
+schminken:наносить макияж(-cя)
+schonen:беречь
+schrecklich:ужасный
+schwarzfahren:ехать без билета
+schwindelig:испытывающий головокружение
+schützen:защищать
+segeln:идти под парусом
+seit:с
+selber:сам
+selbst:самостоятельно
+separat:отдельный
+setzen:садить(ся)
+ausruhen:отдыхать(sich)
+beschweren:жаловаться(sich)
+krankmelden:сообщать (официально) о своей болезни(sich)
+sinken:опускаться
+sogar:даже
+sondern:но, а скорее
+sorgen:беспокоиться
+sorgfältig:тщательно
+sparen:экономить
+speichern:сохранять,хранить
+spezial:специальный
+speziell:особый,специальный
+spätestens:не позднее чем,самое позднее
+starten:начинать
+statt:вместо
+stattfinden:происходить
+stecken:вставлять
+stehlen:красть
+stoßen:толкать
+streiten:ссориться(sich)
+streng:строгий
+städtisch:городской
+ständig:постоянно
+stärken:укреплять
+surfen:заниматься серфингом
+sympathisch:симпатичный
+tagsüber:за день
+tauschen:менять,обменивать
+technisch:технический
+teilnehmen:принимать участие
+teilweise:частично
+telefonisch:телефонный
+tippen:набирать текст
+total:всеобщий
+transportieren:перевозить
+traurig:грустный,печальный
+treiben:заниматься
+trennen:разделять
+trotzdem:несмотря на это
+träumen:мечтать
+turnen:заниматься гимнастикой
+täglich:ежедневно
+umdrehen:поворачиваться
+umfangreich:обширный
+umknicken:подвернуть
+umschreiben:переписать
+umweltfreundlich:экологически чистый
+unbürokratisch:без лишнего бюрократизма
+unfair:несправедливый
+unfreundlich:недружелюбный
+ungarisch:венгерский
+ungenügend:недостаточно
+unhöflich:грубый
+unmöglich:невозможный
+unprofessionell:непрофессиональный
+unsympathisch:несимпатичный
+unterhalten:развлекать
+unternehmen:предпринимать
+unterschreiben:подписывать
+unterstützen:поддерживать
+untersuchen:обследовать
+unvergesslich:незабываемый
+unzufrieden:недовольный
+verabschieden:прощаться (sich)
+veranstalten:устраивать
+verbessern:улучшать
+verbieten:запрещать
+verboten:запрещенный
+verbringen:проводить (время)
+verehrt:уважаемый
+vereinbaren:договариваться
+verlaufen:заблудиться(sich)
+verlegen:класть не на свое место
+verletzen:поранить(-ся)
+verlieben:влюбиться (sich)
+verliebt:влюблённый
+verlieren:терять
+vermeiden:избегать
+vermieten:сдавать в аренду
+vermitteln:посредничать
+verpackt:упакованный
+verpassen:пропустить
+verreisen:путешествовать
+verrückt:сумасшедший
+verschicken:отправлять
+verschieben:отложить
+verschlafen:проспать
+verschreiben:выписывать (рецепт)
+versehentlich:ненамеренно
+verspätet:запоздалый
+verstecken:прятать, прятаться
+verteilen:раздавать,распределять
+verwenden:использовать
+verzichten:отказываться
+vollständig:полный
+vorbeikommen:проходить мимо
+vorbereiten:подготавливать
+vorhanden:в наличии
+vorher:прежде
+vorlesen:читать вслух
+vorschlagen:предлагать
+wach:бодрый
+wahrscheinlich:наверное
+wegen:из-за
+weglaufen:убегать
+weiblich:женский
+weil:потому что
+weinen:плакать
+weiterfahren:продолжать ехать
+weiterhin:далее
+wenig:немного
+werfen:бросать
+wiederverwenden:повторно использовать
+wild:дикий
+witzig:забавный
+wohl:пожалуй
+wundervoll:замечательный
+während:во время,в течении
+wütend:сердитый
+zeitweise:время от времени
+zubereiten:готовить
+zufrieden:довольный
+zuhören:слушать
+zuletzt:в последнюю очередь
+zurückgeben:возвращать
+zusammenarbeiten:сотрудничать
+zuschauen:смотреть
+zuständig:компетентный
+zuverlässig:надежный
+zuzüglich:плюс
+zwischendurch:между делом
+ähnlich:похожий
+ändern:вносить изменения,изменять(-ся)
+ängstlich:боязливый
+ärgerlich:сердитый
+ärgern:злить
+österreichisch:австрийский
+üben:тренировать, практиковаться,упражняться
+überfallen:нападать
+überlasten:перегружать
+übernachten:ночевать
+übernehmen:брать на себя
+überrascht:удивлённый
+übersenden:пересылать
+überweisen:переводить (деньги), перенаправлять
+übrigens:кстати

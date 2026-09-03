@@ -1,0 +1,143 @@
+.keyboard-popup {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+@media (min-width: 992px) {
+    .keyboard-popup {
+        padding: 10px;
+        position: absolute;
+        display: none;
+        z-index: 1000;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+}
+
+@media (max-width: 992px) {
+    .keyboard-popup {
+        display: table;
+    }
+}
+
+.keyboard-popup .row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1px;
+}
+
+.keyboard-popup button {
+    margin: 1px;
+    padding: 14px 14px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+.keyboard-popup button:hover {
+    background-color: #e0e0e0;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+/*    display: flex;*/
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #f9f9f9;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media (min-width: 992px) {
+    main {
+        flex: 1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    main {
+        flex: 1;
+        display: grid;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        width: 100%;
+        margin-top: 100px;
+        max-width: 1500px;
+        max-height: 100vh;
+    }
+
+    header {
+        padding: 10px;
+        font-size: 24px;
+    }
+
+    main {
+        gap: 20px;
+        padding: 20px;
+    }
+}
+
+.gameTile {
+  flex: 1;
+  gap: 1px;
+  margin: auto;
+  display: none;
+}
+
+.menu {
+    display: none;
+    margin-top: 4px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .3rem;
+}
+
+.button {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #1f2937;
+    background-color: #f0f8ff; /* aliceblue */
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition-property: transform;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+    cursor: pointer;
+    border: none;
+    text-align: left;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+.button:active {
+    transform: scale(0.95);
+}
+
+footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}

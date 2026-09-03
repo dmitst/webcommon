@@ -1,1 +1,1 @@
-# webcommon
+common part for games

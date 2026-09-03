@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/scripts.js"></script>
+    <style>
+        input[type="file"] {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header id="puzzleName">Puzzle</header>
+    <main>
+        <div class="menu">
+            <div class="button" id="buttonUpload">⬆Upload</div>
+            <div class="button"><a id="linkSaveFile" href="" download="dictionary.txt">⬇Download</a></div>
+            <div class="button" id="buttonClean">❌Clean</div>
+            <div class="button" id="buttonRecycle">♻Recycle</div>
+            <div><label>Upload from site</label>
+              <label for="selectDictionary"></label><select id="selectDictionary">
+                <option value=""></option>
+                <option value="telc_a1.txt">Telc A1</option>
+                <option value="telc_a2.txt">Telc A2</option>
+                <option value="dict_ab1.txt">Custom dict A and B levels</option>
+                </select>
+            </div>
+
+            <div>Dictionary:&nbsp;<label id="dictionarySize">0/0</label></div>
+
+            <div style="grid-column: span 2; text-align: left;">
+                <span id="buttonBackToGame" class="button">↩Back to game</span>
+            </div>
+        </div>
+        <div class="gameTile"></div>
+    </main>
+</div>
+</body>
+</html>
