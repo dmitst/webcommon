@@ -1,160 +1,156 @@
-ab с, от 
-an у, к, на
-da тут, сейчас
-in в
-ja да
-ne нет
-so так, итак
-um вокруг, у
-wo где
-zu к, слишком
-eh прежде, раньше
-Ei яйцо
-ex бывший
+ab: с, от 
+an: у, к, на
+da: тут, сейчас
+in: в
+ja" да
+ne: нет
+so: так, итак
+um: вокруг, у
+wo: где
+zu: к, слишком
+eh: прежде, раньше
+Ei: яйцо
+ex: бывший
 #Восклицания
 gleichfalls: Взаимно!
 klasse: Класс!
 prima: Круто!
 prost: Восклицание-тост
 super: Супер!
-verzeihung: Простите!
-wasfürein: Что за ..!
+die Verzeihung: Простите!
+#was für ein: Что за ..!
 #Общество
-wunderbar: Чудесно!
-bevölkerung: население
-bürger: горожанин, гражданин
-bewohner: житель
-einwohner: житель
-Öffentlichkeit: общественность, публичность
+wunderbar: чудесно
+die Bevölkerung: население
+der Bürger: горожанин, гражданин
+der Bewohner: житель
+der Einwohner: житель
+die Öffentlichkeit: общественность, публичность
 öffentlich: публичный, общественный
-gemeinschaft: сообщество
-gesellschaft: товарищество, общество
-freundschaft: дружба
+die Gemeinschaft: сообщество
+die Gesellschaft: товарищество, общество
+die Freundschaft: дружба
 menschlich: человеческий
-typ: тип; парень [разг.]
-jugend: молодёжь
-#Брак
-bub: мальчик [на юге германии, диалектально]
-ehe: брак
-ehepaar: супружеская пара
-sichscheidenlassen: разводиться
-geschieden: разведён
-scheidung: развод
-getrenntleben: жить отдельно; быть больше не вместе
-sichtrennen: разъезжаться; разделять
-trennen: разделять, отделять [например, белки от желтков]
-#Семья
-trennung: расставание, разлука
-heim: дом, родина; приют; домой [идти, возвращаться и т. п.]
+der Typ: тип; парень [разг.]
+die Jugend: молодёжь
+#Брак/Семья
+der Bub: мальчик [на юге германии, диалектально]
+die Ehe: брак
+das Ehepaar: супружеская пара
+#sich scheiden lassen: разводиться
+geschieden: разведённый
+die Scheidung: развод
+#getrennt leben: жить отдельно
+trennen: разделять, отделять [например, белки от желтков]; +sich - разъезжаться
+die Trennung: расставание, разлука
+das Heim: дом, родина; приют; домой [идти, возвращаться и т. п.]
 heimlich: тайно
 verwandt: родственный, похожий, близкий
-generation: поколение
-angehörige: родственник, der verwandte
-nachwuchs: потомство
-enkel: внук
-onkel: дядя
-tante: тётя
-neffe: племянник
-nichte: племянница
-cousine: кузина
-cousin: кузен
+die Generation: поколение
+der Angehörige: родственник
+der Verwandte: родственник
+der Nachwuchs: потомство, молодежь
+der Enkel: внук
+der Onkel: дядя
+die Tante: тётя
+der Neffe: племянник
+die Nichte: племянница
+der Cousin: кузен
+die Cousine: кузина
 #Социальные контакты
-haustier: домашнее животное
+das Haustier: домашнее животное
 selber: самостоятельно
 gemeinsam: вместе
 miteinander: друг с другом
-beziehung: отношение, отношения
-sichverabreden: договориться делать что-то вместе; договариваться
+die Beziehung: отношение, отношения
+#sich verabreden: договориться делать что-то вместе; договариваться
 verabreden: назначать [встречу, время]
-verabredung: договорённость
-treffpunkt: пункт встречи
-sichtreffen: встречаться [регулярно, по договорённости]
+die Verabredung: договорённость
+der Treffpunkt: пункт встречи
 treffen: встретить кого-то [часто случайно]
-empfang: приём, приёмная
+der Empfang: приём, приёмная
 empfangen: принимать, встречать
 lächeln: улыбаться
 grüßen: приветствовать
-gruß: приветствие
+der Gruß: приветствие
 küssen: целовать
-kuss: поцелуй
+der Kuss: поцелуй
 umarmen: обнимать
-eindruck: впечатление
-kommunikation: коммуникация
-dialog: диалог
+der Eindruck: впечатление
+die Kommunikation: коммуникация
+der Dialog: диалог
 duzen: говорить «на ты»
 siezen: говорить «на вы»
-diskussion: дискуссия
+die Diskussion: дискуссия
 widersprechen: возражать
 wetten: спорить [на что-то]
-sichweigern: осмеливаться
-kritik: критика
+weigern(sich): отказываться, уклоняться 
+die Kritik: критика
 kritisieren: критиковать
 kritisch: критический
 peinlich: стыдный
-reaktion: реакция
-sichetwasgefallenlassen: принять что-либо, даже если это очень неприятно; «проглотить» услышанное
-konflikt: конфликт
+die Reaktion: реакция
+#sich etwas gefallen lassen: принять что-либо, даже если это очень неприятно; «проглотить» услышанное
+der Konflikt: конфликт
 sichstreiten: ругаться
-streit: ссора
-rücksicht: уважение, обращение внимания на потребности окружающих
-respekt: уважение в общем смысле [например, к старшим]
-kompromiss: компромисс
-sicheinigen: договариваться, приходить к соглашению
+der Streit: ссора
+die Rücksicht: уважение, обращение внимания на потребности окружающих
+der Respekt: уважение в общем смысле [например, к старшим]
+der Kompromiss: компромисс
+einigen(sich): договариваться, приходить к соглашению
 entgegenkommen: пойти навстречу
 einverstanden: согласен, согласный
 verzeihen: прощать, извинять
 loben: хвалить
-ratschlag: совет, рекомендация
-sichverabschieden: прощаться
-verabschieden: принимать [закон и т. п.]
-abschied: прощание
+der Ratschlag: совет, рекомендация
+verabschieden: принимать [закон и т. п.]; +sich - прощаться
+der Abschied: прощание
 #Чувства и эмоции
-gratulation: поздравление
+die Gratulation: поздравление
 spüren: чувствовать [обычно физически]
 fühlen: чувствовать [обычно эмоционально]
-gefühl: чувство, ощущение
+das Gefühl: чувство, ощущение
 gucken: глядеть
 schauen: смотреть
 zuschauen: наблюдать; наблюдать, смотреть как кто-то что-то делает, что-то происходит
 blind: слепой
-sichärgern: злиться
 ärgern: злить
 ärgerlich: [это] неприятно, обидно, раздражает
-Ärger: злость; проблемы [с кем-либо]
+der Ärger: злость; проблемы [с кем-либо]
 wütend: яростный, в ярости
-sichgewöhnen: привыкать
+gewöhnen: приучать, +sich - привыкать
 gewöhnlich: привычно, обычно; обычный
 gewohnt: привыкший
-gewohnheit: привычка
-sichlangweilen: скучать
-langeweile: скука
-sichfürchten: бояться чего-либо
-schreck: ужас
-sichwundern: удивляться
-sichirren: ошибаться
-gedanke: мысль
+die Gewohnheit: привычка
+langweilen: надоедать к-л, +sich - скучать
+die Langeweile: скука
+fürchten(sich): бояться чего-либо 
+der Schreck: ужас
+wundern: удивлять
+irren(sich): ошибаться
+der Gedanke: мысль
 nachdenken: обдумывать
 merken: замечать
 zweifeln: сомневаться
-zweifel: сомнение
-sorge: забота
-verständnis: понимание
+der Zweifel: сомнение
+die Sorge: забота
+das Verständnis: понимание
 verständlich: понятный, ясный, доступный для понимания
-gewissen: совесть
-humor: юмор
-mut: смелость, отвага
+das Gewissen: совесть
+der Humor: юмор
+der Mut: смелость, отвага
 mutig: смелый, отважный
-freude: радость
-geduld: терпение
-absicht: намерение
-fantasie: фантазия
-liebe: любовь
-mühe: старание, усердие
-pech: неудача
-hoffnung: надежда
-laune: настроение
-stimmung: настроение
-träne: слеза
+die Freude: радость
+die Geduld: терпение
+die Absicht: намерение
+die Fantasie: фантазия
+die Liebe: любовь
+die Mühe: старание, усердие
+das Pech: неудача
+die Hoffnung: надежда
+die Laune: настроение
+die Stimmung: настроение
+die Träne: слеза
 schreien: кричать
 schweigen: молчать
 brennen: гореть
@@ -164,86 +160,86 @@ leiden: страдать
 stolz: гордый
 stumm: немой
 taub: глухой
-traum: идеальный, моей мечты [приставка]
+der Traum: мечта,сон; идеальный, моей мечты [приставка]
 verrückt: безумный 
 wahnsinnig: безумный 
-wohl: хорошо [например, себя чувствовать]
+wohl: хорошо [например, себя чувствовать]; вероятно
 #В городе и деревне
 hassen: ненавидеть
 städtisch: городской
-metropole: метрополия
-viertel: квартал, район
-zentrum: центр
+die Metropole: метрополия
+das Viertel: квартал, район
+das Zentrum: центр
 zentral: центральный
-lärm: шум
-zone: зона [например, пешеходная]
+der Lärm: шум
+die Zone: зона [например, пешеходная]
 ländlich: деревенский, сельский
-rand: край, окраина
-vorort: пригород; пригород
-hof: двор
-bau: стройка
-gebäude: здание, постройка
-turm: башня
-burg: крепость
-hütte: хижина
-bauernhof: ферма, крестьянское хозяйство
-rathaus: ратуша
-feuerwehr: пожарная охрана
-fundbüro: бюро находок
+der Rand: край, окраина, грань
+der Vorort: пригород; пригород
+der Hof: двор
+der Bau: стройка
+das Gebäude: здание, постройка
+der Turm: башня
+die Burg: крепость
+die Hütte: хижина
+der Bauernhof: ферма, крестьянское хозяйство
+das Rathaus: ратуша
+die feuerwehr: пожарная охрана
+das Fundbüro: бюро находок
 #Почта
-lager: склад, лагерь
-bankleitzahl: банковский код, бик
-einschreiben: письмо для получения под роспись получателя
-briefumschlag: конверт
-briefkasten: почтовый ящик
-briefträger: почтальон
-#Дом, квартира, комнаты
+das Lager: склад, лагерь
+die Bankleitzahl: банковский код, бик
+das Einschreiben: письмо для получения под роспись получателя
+der Briefumschlag: конверт
+der Briefkasten: почтовый ящик
+der Briefträger: почтальон
 senden: отправлять
-grundstück: земельный участок
-tor: ворота
-terrasse: терраса
-mauer: стена [внешняя]
-wand: стена [внутренняя]
-dach: крыша
-decke: одеяло; потолок
-etage: этаж
-treppenhaus: лестничная площадка
-leiter: лестница [приставная]; руководитель
-stufe: ступень
-lift: лифт
-zuhause: родной дом
-flur: коридор, der korridor
-gang: проход; коридор; походка; передача [в машине]
-korridor: коридор, der flur
-saal: зал
-bad: ванная комната
-badewanne: ванна
-leitung: -провод [например, трубопровод, электрические кабеля и т.п.]
-garderobe: гардероб
-klimaanlage: кондиционер
-anlage: установка, устройство, система для чего-либо
-alarm: сигнал тревоги
+#Дом, квартира, комнаты
+das Grundstück: земельный участок
+das Tor: ворота
+die Terrasse: терраса
+die Mauer: стена [внешняя]
+die Wand: стена [внутренняя]
+das Dach: крыша
+die Decke: одеяло; потолок
+die Etage: этаж
+das Treppenhaus: лестничная площадка
+der Leiter: лестница [приставная]; руководитель
+die Stufe: ступень
+der Lift: лифт
+das Zuhause: родной дом
+der Flur: коридор, der korridor
+der Gang: проход; коридор; походка; передача [в машине]
+der Korridor: коридор
+der Saal: зал
+das Bad: ванная комната
+die Badewanne: ванна
+die Leitung: -провод [например, трубопровод, электрические кабеля и т.п.]
+die Garderobe: гардероб
+die Klimaanlage: кондиционер
+die Anlage: установка, устройство, система для чего-либо
+der Alarm: сигнал тревоги
 klingeln: звонить в звонок
 klingen: звенеть, звучать
 #Мебель и интерьер
-klingel: дверной звонок
-möbel: мебель
+die Klingel: дверной звонок
+das Möbel: мебель
 möbliert: меблированный
-sessel: кресло
-couch: диван
-regal: полка
-kissen: подушка
-fernsehen: телевидение
-backofen: духовка
+der Sessel: кресло
+die Couch: диван
+das Regal: полка
+das Kissen: подушка
+das Fernsehen: телевидение
+der Backofen: духовка
 dekorieren: декорировать, украшать
-spiegel: зеркало
-teppich: ковёр
-wecker: будильник
-kanne: кувшин, чайник
-kerze: свеча
-vase: ваза
-fotografie: фотография
-puppe: кукла
+der Spiegel: зеркало
+der Teppich: ковёр
+der Wecker: будильник
+die Kanne: кувшин, чайник
+die Kerze: свеча
+die Vase: ваза
+die Fotografie: фотография
+die Puppe: кукла
 individuell: индивидуальный
 angenehm: приятный
 gemütlich: уютный
@@ -254,21 +250,21 @@ riesig: огромный
 schief: кривой, косой
 sichtbar: видимый
 speziell: специальный
-#Материалы
 spitz: острый, с острым концом
-material: материал
-stoff: материал
-holz: дерево [материал]
-metall: металл
-plastik: пластик
-kunststoff: пластик
-gold: золото
-leder: кожа [животного]
-pflaster: пластырь; брусчатка
+#Материалы
+das Material: материал
+der Stoff: вещество, материя, тема/сюжет/содержание
+das Holz: дерево [материал]
+das Metall: металл
+das Plastik: пластик
+der Kunststoff: пластик
+das Gold: золото
+das Leder: кожа [животного]
+das Pflaster: пластырь; брусчатка
+die Wolle: шерсть
 #Домашнее хозяйство
-wolle: шерсть
 mieter: арендатор
-raucher: курящий человек
+raucher: курильщик
 nichtraucher: некурящий человек
 gegenstand: предмет, объект
 zeug: вещь, предмет
@@ -1877,4 +1873,4 @@ entwederoder: или … или
 jedesto: чем … тем
 sowohlalsauch: не только, но и
 umzu: чтобы
-wedernoch: ни … ни
+#weder...noch...: ни … ни

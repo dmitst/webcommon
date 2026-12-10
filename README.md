@@ -14,6 +14,7 @@ webcommon/
 ├── css/
 │   └── style.css           # Base stylesheet
 ├── js/
+│   ├── loader.js           # Loads the base template into a project
 │   └── scripts.js          # Common JavaScript utilities
 └── README.md
 ```
@@ -28,6 +29,27 @@ You can reference files from this repository using raw GitHub URLs in your other
 ```html
 <link rel="stylesheet" href="https://raw.githubusercontent.com/dmitst/webcommon/main/css/style.css">
 <script src="https://raw.githubusercontent.com/dmitst/webcommon/main/js/scripts.js"></script>
+```
+
+### Loading the Shared Page as a Base
+
+Add a `#localExtension` element containing the project's own UI, then load the
+shared loader and the project's script:
+
+```html
+<div id="localExtension">
+    <!-- Project-specific UI -->
+</div>
+<script src="https://dmitst.github.io/webcommon/js/loader.js"></script>
+<script src="js/game.js"></script>
+```
+
+The loader fetches `index.html`, moves `#localExtension` into its `.gameTile`,
+and loads the shared styles and scripts. Project code that needs the shared page
+to be ready can listen for `webcommon:loaded`:
+
+```js
+window.addEventListener("webcommon:loaded", initializeGame, { once: true });
 ```
 
 #### Direct File URLs

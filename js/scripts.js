@@ -143,7 +143,7 @@ function httpGet(url) {
 function loadSuppliedDictionary() {
   let d = document.getElementById("selectDictionary").value;
   document.getElementById("selectDictionary").value = "";
-  let str = httpGet(`https://dmitst.github.io/webcrossword/${d}`);
+  let str = httpGet(`https://dmitst.github.io/webcommon/dictionaries/${d}`);
   parseDictionary(str);
 }
 
