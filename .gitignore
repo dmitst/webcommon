@@ -1,0 +1,14 @@
+# Include your project-specific ignores in this file
+# Read about how to use .gitignore: https://help.github.com/articles/ignoring-files
+# Useful .gitignore templates: https://github.com/github/gitignore
+node_modules
+dist
+.cache
+.editorconfig
+.gitattributes
+.idea
+.vscode
+*.iml
+dictionaries/sources/gemini-code-1787487114596.py
+dictionaries/sources/dic.py
+dictionaries/sources/dictionary.txt.tmp
