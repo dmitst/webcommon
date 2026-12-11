@@ -45,7 +45,7 @@ function showGame() {
 }
 
 function showSize() {
-  document.getElementById("dictionarySize").innerHTML = `${deck.length}/${thesaurus.size}`;
+  document.getElementById("dictionarySize").innerHTML = "12345/12345"//`${deck.length}/${thesaurus.size}`;
 }
 
 function showMenu() {

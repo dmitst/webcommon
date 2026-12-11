@@ -117,9 +117,39 @@ header {
 .menu {
     display: none;
     margin-top: 4px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: .3rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    box-sizing: border-box;
+    width: 100%;
+    gap: .5rem .3rem;
+}
+
+.menu #buttonBackToGame {
+    display: inline-block;
+}
+
+.menu .dictionary-size {
+    align-self: center;
+    text-align: right;
+    container-type: inline-size;
+}
+
+.menu .dictionary-size > span {
+    font-size: .75rem;
+    white-space: nowrap;
+}
+
+@supports (font-size: 1cqi) {
+    .menu .dictionary-size > span {
+        font-size: clamp(.5rem, 6.5cqi, .875rem);
+    }
+}
+
+.menu #selectDictionary {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
 }
 
 .button {
