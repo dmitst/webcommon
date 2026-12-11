@@ -94,7 +94,7 @@ function parseDictionary(text) {
 
 function resolveKeyParser() {
   if (typeof keyParser === "undefined") {
-    parser = parseAsFlashcard;
+    return parseAsFlashcard;
   }
 
   const parser = typeof keyParser === "string" ? globalThis[keyParser] : keyParser;
@@ -154,6 +154,7 @@ function httpGet(url) {
 
 function loadSuppliedDictionary() {
   let d = document.getElementById("selectDictionary").value;
+  console.log(`loading supplied dictionary ${d}`);
   document.getElementById("selectDictionary").value = "";
   let str = httpGet(`https://dmitst.github.io/webcommon/dictionaries/${d}`);
   parseDictionary(str);
