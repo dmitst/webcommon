@@ -1,4 +1,3 @@
-let keyParser = parseAsFlashcard // parseAsWord
 let deck = [];
 let thesaurus = new Map();
 
@@ -17,7 +16,7 @@ function saveDictionary() {
 function clearDictionary() {
   deck = [];
   thesaurus.clear();
-  storeDictionary();
+  storeDictionary(document.title);
   showSize();
 }
 
@@ -35,7 +34,7 @@ function shuffle(array) {
 
 function recycleDictionary() {
   copyDeck();
-  storeDictionary();
+  storeDictionary(document.title);
   showSize();
 }
 
@@ -45,7 +44,7 @@ function showGame() {
 }
 
 function showSize() {
-  document.getElementById("dictionarySize").innerHTML = "12345/12345"//`${deck.length}/${thesaurus.size}`;
+  document.getElementById("dictionarySize").innerHTML = ""//`${deck.length}/${thesaurus.size}`;
 }
 
 function showMenu() {
@@ -71,6 +70,7 @@ function loadDictionary(e) {
 //Expression: @expression:translation
 //Comment: #comment
 function parseDictionary(text) {
+  const parseKey = resolveKeyParser();
   const lines = text.split(/\r\n|\n/);
   for (let i = 0; i !== lines.length; i++) {
     const line = lines[i].split(/\s*:\s*/, 2);
@@ -79,7 +79,7 @@ function parseDictionary(text) {
       console.log(`comment: "${lines[i]}"`);
     } else if (line.length === 2) {
       const val = line[1].trim();
-      let newKey = keyParser(key);
+      const newKey = parseKey(key);
       if (newKey !== "") {
         thesaurus.set(newKey, val); // we prefer to override value from the new dictionary
       }
@@ -88,8 +88,20 @@ function parseDictionary(text) {
     }
   }
   copyDeck();
-  storeDictionary();
+  storeDictionary(document.title);
   showSize();
+}
+
+function resolveKeyParser() {
+  if (typeof keyParser === "undefined") {
+    parser = parseAsFlashcard;
+  }
+
+  const parser = typeof keyParser === "string" ? globalThis[keyParser] : keyParser;
+  if (typeof parser !== "function") {
+    throw new Error(`keyParser "${keyParser}" does not resolve to a function.`);
+  }
+  return parser;
 }
 
 function parseAsFlashcard(key) {
@@ -186,6 +198,6 @@ window.onload = function () {
   document.getElementById('buttonClean').addEventListener("click", clearDictionary);
   document.getElementById('buttonRecycle').addEventListener("click", recycleDictionary);
   document.getElementById('buttonBackToGame').addEventListener("click", showGame);
-  readDictionary();
+  readDictionary(document.title);
   showMenu();
 }
