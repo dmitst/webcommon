@@ -2,13 +2,16 @@
   const mainUrl = "https://dmitst.github.io/webcommon/index.html";
 
   async function loadMain() {
+    console.info(`Loading the shared page from ${mainUrl}...`);
     const extension = document.getElementById("localExtension");
     if (!extension) {
+      console.error("The page is missing #localExtension.");
       throw new Error("The page is missing #localExtension.");
     }
 
     const response = await fetch(mainUrl);
     if (!response.ok) {
+      console.error(`Could not load the shared page (${response.status}).`);
       throw new Error(`Could not load the shared page (${response.status}).`);
     }
 
@@ -17,6 +20,7 @@
     const gameTile = main.querySelector(".gameTile");
     const remoteScript = main.querySelector("script[src]");
     if (!gameTile || !remoteScript) {
+      console.error("The shared page is missing .gameTile or its script.");
       throw new Error("The shared page is missing .gameTile or its script.");
     }
 
@@ -52,6 +56,7 @@
     if (typeof window.initPuzzle === "function") {
       window.initPuzzle();
     }
+    console.info("The shared page has been loaded successfully.");
     window.dispatchEvent(new Event("webcommon:loaded"));
   }
 
