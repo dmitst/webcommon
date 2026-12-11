@@ -32,6 +32,7 @@
     }
 
     document.body.innerHTML = main.body.innerHTML;
+    document.getElementById("puzzleName").textContent = main.title;
     extension.hidden = false;
     document.querySelector(".gameTile").append(extension);
 
@@ -47,6 +48,9 @@
     });
     if (typeof window.onload === "function") {
       window.onload();
+    }
+    if (typeof window.initPuzzle === "function") {
+      window.initPuzzle();
     }
     window.dispatchEvent(new Event("webcommon:loaded"));
   }
