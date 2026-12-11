@@ -147,10 +147,11 @@ function loadSuppliedDictionary() {
   parseDictionary(str);
 }
 
-function createKeyboard(parent, keyHandler) {
+function createKeyboard({parent, className='keyboard-popup', id="keyboard", keyHandler}) {
   const popup = document.createElement('div');
-  popup.className = 'keyboard-popup';
-
+  popup.className = className;
+  popup.id = id;
+  
   const layout = [
     ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
     ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l'],
@@ -187,5 +188,4 @@ window.onload = function () {
   document.getElementById('buttonBackToGame').addEventListener("click", showGame);
   readDictionary();
   showMenu();
-  // createKeyboard(document.querySelector('.gameTile'), function(c) {console.info("key pressed: " + c)})
 }

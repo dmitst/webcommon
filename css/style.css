@@ -1,3 +1,10 @@
+.keyboard-popup-force {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: table;
+}
+
 .keyboard-popup {
     background-color: #fff;
     border: 1px solid #ccc;
