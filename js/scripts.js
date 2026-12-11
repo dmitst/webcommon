@@ -16,7 +16,7 @@ function saveDictionary() {
 function clearDictionary() {
   deck = [];
   thesaurus.clear();
-  storeDictionary(document.title);
+  storeDictionary();
   showSize();
 }
 
@@ -34,7 +34,7 @@ function shuffle(array) {
 
 function recycleDictionary() {
   copyDeck();
-  storeDictionary(document.title);
+  storeDictionary();
   showSize();
 }
 
@@ -44,7 +44,7 @@ function showGame() {
 }
 
 function showSize() {
-  document.getElementById("dictionarySize").innerHTML = ""//`${deck.length}/${thesaurus.size}`;
+  document.getElementById("dictionarySize").innerHTML = `${deck.length}/${thesaurus.size}`;
 }
 
 function showMenu() {
@@ -88,7 +88,7 @@ function parseDictionary(text) {
     }
   }
   copyDeck();
-  storeDictionary(document.title);
+  storeDictionary();
   showSize();
 }
 
@@ -198,6 +198,6 @@ window.onload = function () {
   document.getElementById('buttonClean').addEventListener("click", clearDictionary);
   document.getElementById('buttonRecycle').addEventListener("click", recycleDictionary);
   document.getElementById('buttonBackToGame').addEventListener("click", showGame);
-  readDictionary(document.title);
+  readDictionary();
   showMenu();
 }
