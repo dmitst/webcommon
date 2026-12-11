@@ -147,11 +147,11 @@ function loadSuppliedDictionary() {
   parseDictionary(str);
 }
 
-function createKeyboard({parent, className='keyboard-popup', id="keyboard", keyHandler}) {
+function createKeyboard({parent, force=false, id="keyboard", keyHandler}) {
   const popup = document.createElement('div');
-  popup.className = className;
+  popup.className = "keyboard-popup" + (force ? " keyboard-popup-force" : "");
   popup.id = id;
-  
+
   const layout = [
     ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
     ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l'],
