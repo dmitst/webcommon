@@ -1,6 +1,6 @@
 (() => {
   const mainUrl = "https://dmitst.github.io/webcommon/index.html";
-
+console.info("before loadMain");
   async function loadMain() {
     console.info(`Loading the shared page from ${mainUrl}...`);
     const extension = document.getElementById("localExtension");
@@ -66,4 +66,6 @@
     message.textContent = error.message;
     document.body.replaceChildren(message);
   });
+
+console.info("after loadMain");
 })();
