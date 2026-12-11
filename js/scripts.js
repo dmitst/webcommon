@@ -94,6 +94,7 @@ function parseDictionary(text) {
 
 function resolveKeyParser() {
   if (typeof keyParser === "undefined") {
+    console.log("keyParser is not defined, using parseAsFlashcard");
     return parseAsFlashcard;
   }
 
@@ -101,6 +102,7 @@ function resolveKeyParser() {
   if (typeof parser !== "function") {
     throw new Error(`keyParser "${keyParser}" does not resolve to a function.`);
   }
+  console.log(`using keyParser ${keyParser}`);
   return parser;
 }
 
