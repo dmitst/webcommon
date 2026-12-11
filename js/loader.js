@@ -20,7 +20,7 @@
       throw new Error("The shared page is missing .gameTile or its script.");
     }
 
-    document.title = main.title;
+    //document.title = main.title;
     for (const stylesheet of main.querySelectorAll('link[rel="stylesheet"]')) {
       const link = document.createElement("link");
       link.rel = "stylesheet";
@@ -32,7 +32,7 @@
     }
 
     document.body.innerHTML = main.body.innerHTML;
-    document.getElementById("puzzleName").textContent = main.title;
+    document.getElementById("puzzleName").textContent = document.title;
     extension.hidden = false;
     document.querySelector(".gameTile").append(extension);
 
