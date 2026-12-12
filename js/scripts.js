@@ -180,6 +180,7 @@ function createKeyboard({parent, force=false, id="keyboard", keyHandler}) {
 
     row.forEach(key => {
       const button = document.createElement('button');
+      button.id = `${id}-${key}`;
       button.textContent = key;
       button.onclick = () => keyHandler(key);
       rowDiv.appendChild(button);
