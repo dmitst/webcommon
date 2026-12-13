@@ -39,6 +39,7 @@ function recycleDictionary() {
 }
 
 function showGame() {
+  window.dispatchEvent(new Event("webcommon:showGame"));
   document.querySelector('.menu').style.display = 'none';
   document.querySelector('.gameTile').style.display = 'grid';
 }

@@ -49,9 +49,7 @@
     if (typeof window.onload === "function") {
       window.onload();
     }
-    if (typeof window.initPuzzle === "function") {
-      window.initPuzzle();
-    }
+    
     // console.info("The shared page has been loaded successfully.");
     window.dispatchEvent(new Event("webcommon:loaded"));
   }
