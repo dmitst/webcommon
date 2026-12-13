@@ -110,7 +110,11 @@ header {
 .gameTile {
   flex: 1;
   gap: 1px;
-  margin: auto;
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
   display: none;
 }
 
