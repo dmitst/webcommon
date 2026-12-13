@@ -156,7 +156,7 @@ header {
     }
 }
 
-.menu #selectDictionary {
+.menuItem {
     display: block;
     box-sizing: border-box;
     width: 100%;
